@@ -18,7 +18,7 @@ st.set_page_config(
 # ---------------------------------------------------------
 # Data Load + Clean (Load Dataset)
 # ---------------------------------------------------------
-DATA_PATH = "C:/Users/kanch/Downloads/data.csv"
+DATA_PATH = "cleaned_data.csv"
 
 
 @st.cache_data
