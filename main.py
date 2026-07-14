@@ -18,7 +18,7 @@ st.set_page_config(
 # ---------------------------------------------------------
 # Data Load + Clean (Load Dataset)
 # ---------------------------------------------------------
-DATA_PATH = "cleaned_data.csv"
+DATA_PATH = "data.csv"
 
 
 @st.cache_data
